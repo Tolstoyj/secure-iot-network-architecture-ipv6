@@ -1,0 +1,59 @@
+
+        <html>
+        <head>
+            <title>Secure IoT Architecture Test Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 40px; }
+                table { border-collapse: collapse; width: 80%; margin-bottom: 30px; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                img { max-width: 600px; margin-bottom: 20px; }
+            </style>
+        </head>
+        <body>
+            <h1>Secure IoT Architecture Validation Report</h1>
+            
+            <h2>1. Performance Comparison (FR10, FR11)</h2>
+            <table>
+                <tr>
+                    <th>Metric</th>
+                    <th>Baseline (Unsecured)</th>
+                    <th>Secured (IPsec + SEND)</th>
+                    <th>Overhead</th>
+                </tr>
+                <tr>
+                    <td>Mean Latency (ms)</td>
+                    <td>2.53</td>
+                    <td>3.78</td>
+                    <td>1.25 ms</td>
+                </tr>
+                <tr>
+                    <td>Throughput (kbps)</td>
+                    <td>2.45</td>
+                    <td>2.42</td>
+                    <td>0.9% reduction</td>
+                </tr>
+                <tr>
+                    <td>Packet Loss (%)</td>
+                    <td>0.0%</td>
+                    <td>0.0%</td>
+                    <td>N/A</td>
+                </tr>
+            </table>
+            
+            <img src="charts/latency_comparison.png" alt="Latency Comparison">
+            <br>
+            <img src="charts/throughput_comparison.png" alt="Throughput Comparison">
+            
+            <h2>2. Security Validation (FR8, FR9)</h2>
+            <p>Analysis of captured traffic during the secured run:</p>
+            <ul>
+                <li>Total Packets Captured: 32</li>
+                <li>IPv6 Packets: 32</li>
+                <li>IPsec ESP Packets: 10 (Validates TC3)</li>
+                <li>Plaintext UDP Packets: 0</li>
+                <li>SEND Protected ND Packets: 0 (Validates TC4)</li>
+            </ul>
+        </body>
+        </html>
+        

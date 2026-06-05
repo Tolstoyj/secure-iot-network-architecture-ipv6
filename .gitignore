@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local config
+venv/
+.venv/
+env/
+ENV/
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Duplicated export/archive artifacts
+Secure_IoT_Network_Architecture_Code/
+Secure_IoT_Network_Architecture_Code.zip
+Final_Report_Screenshots/
+*.docx
+
+# Generated packet captures
+simulation/results/pcap/*.pcap

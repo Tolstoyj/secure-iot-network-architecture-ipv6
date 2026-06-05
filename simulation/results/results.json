@@ -1,0 +1,1 @@
+{"baseline": {"latency": 2.5284076364079855, "throughput": 2.4461524065690203, "packets_stolen": 10}, "secured": {"latency": 3.7817803973632067, "throughput": 2.4230011283193984, "packets_stolen": 0}, "charts": {"latency": "latency_comparison.png", "throughput": "throughput_comparison.png"}}
